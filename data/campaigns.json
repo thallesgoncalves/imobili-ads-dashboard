@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:20:14.569Z",
+  "generated_at": "2026-11-28T19:01:40.787Z",
   "source": "meta-marketing-api",
   "days_back": 90,
   "rows": [
@@ -1661,11 +1661,11 @@
       "campaign_id": "120249316656350186",
       "campaign": "[Cadastro][Horizon Trade Center] - Formulário",
       "adset": "",
-      "spend": 48.26,
-      "impressions": 510,
+      "spend": 48.62,
+      "impressions": 514,
       "clicks": 10,
-      "ctr": 1.960784,
-      "cpc": 4.826,
+      "ctr": 1.945525,
+      "cpc": 4.862,
       "leads": 0,
       "cost_per_lead": null
     },
@@ -1689,13 +1689,13 @@
       "campaign_id": "120230292508270186",
       "campaign": "[Cadastro][Stella Maris] - Formulário",
       "adset": "",
-      "spend": 10.36,
-      "impressions": 222,
-      "clicks": 9,
-      "ctr": 4.054054,
-      "cpc": 1.151111,
-      "leads": 1,
-      "cost_per_lead": 10.36
+      "spend": 30.91,
+      "impressions": 770,
+      "clicks": 17,
+      "ctr": 2.207792,
+      "cpc": 1.818235,
+      "leads": 3,
+      "cost_per_lead": 10.303333333333333
     },
     {
       "date": "2026-11-28",
@@ -1703,13 +1703,13 @@
       "campaign_id": "120246911899740186",
       "campaign": "[Cadastro][Sitges][Investidores] - Formulário",
       "adset": "",
-      "spend": 7.27,
-      "impressions": 1390,
-      "clicks": 88,
-      "ctr": 6.330935,
-      "cpc": 0.082614,
+      "spend": 12.88,
+      "impressions": 2246,
+      "clicks": 128,
+      "ctr": 5.69902,
+      "cpc": 0.100625,
       "leads": 4,
-      "cost_per_lead": 1.8175
+      "cost_per_lead": 3.22
     },
     {
       "date": "2026-11-28",
@@ -1717,11 +1717,11 @@
       "campaign_id": "120249316656350186",
       "campaign": "[Cadastro][Horizon Trade Center] - Formulário",
       "adset": "",
-      "spend": 6.67,
-      "impressions": 93,
+      "spend": 10.01,
+      "impressions": 124,
       "clicks": 1,
-      "ctr": 1.075269,
-      "cpc": 6.67,
+      "ctr": 0.806452,
+      "cpc": 10.01,
       "leads": 0,
       "cost_per_lead": null
     },
@@ -1731,11 +1731,11 @@
       "campaign_id": "120249317522920186",
       "campaign": "[Cadastro][Sun Beach Home] - Formulário",
       "adset": "",
-      "spend": 3.92,
-      "impressions": 72,
-      "clicks": 5,
-      "ctr": 6.944444,
-      "cpc": 0.784,
+      "spend": 11.46,
+      "impressions": 121,
+      "clicks": 7,
+      "ctr": 5.785124,
+      "cpc": 1.637143,
       "leads": 0,
       "cost_per_lead": null
     }
@@ -1745,8 +1745,8 @@
       {
         "account": "CA - LANÇAMENTOS",
         "currency": "BRL",
-        "balance_available": 4476.28,
-        "funding_label": "Saldo disponível (R$4.476,28 BRL)"
+        "balance_available": 4435.86,
+        "funding_label": "Saldo disponível (R$4.435,86 BRL)"
       },
       {
         "account": "CA - INSTITUCIONAL",
@@ -1760,21 +1760,21 @@
         "account": "CA - LANÇAMENTOS",
         "campaign_id": "120249317522920186",
         "name": "[Cadastro][Sun Beach Home] - Formulário",
-        "status": "ACTIVE",
+        "status": "PAUSED",
         "daily_budget": 70,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 66.08
+        "budget_remaining": 58.54
       },
       {
         "account": "CA - LANÇAMENTOS",
         "campaign_id": "120249316656350186",
         "name": "[Cadastro][Horizon Trade Center] - Formulário",
-        "status": "ACTIVE",
+        "status": "PAUSED",
         "daily_budget": 40,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 33.33
+        "budget_remaining": 29.99
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -1824,7 +1824,7 @@
         "daily_budget": 20,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 12.73
+        "budget_remaining": 7.12
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2004,7 +2004,7 @@
         "daily_budget": 45,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 34.64
+        "budget_remaining": 14.09
       },
       {
         "account": "CA - LANÇAMENTOS",
