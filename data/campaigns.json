@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:01:40.787Z",
+  "generated_at": "2026-11-29T00:33:33.100Z",
   "source": "meta-marketing-api",
   "days_back": 90,
   "rows": [
@@ -1633,13 +1633,13 @@
       "campaign_id": "120230292508270186",
       "campaign": "[Cadastro][Stella Maris] - Formulário",
       "adset": "",
-      "spend": 43.01,
-      "impressions": 1291,
+      "spend": 43.02,
+      "impressions": 1292,
       "clicks": 34,
-      "ctr": 2.633617,
-      "cpc": 1.265,
+      "ctr": 2.631579,
+      "cpc": 1.265294,
       "leads": 1,
-      "cost_per_lead": 43.01
+      "cost_per_lead": 43.02
     },
     {
       "date": "2026-11-27",
@@ -1689,13 +1689,13 @@
       "campaign_id": "120230292508270186",
       "campaign": "[Cadastro][Stella Maris] - Formulário",
       "adset": "",
-      "spend": 30.91,
-      "impressions": 770,
-      "clicks": 17,
-      "ctr": 2.207792,
-      "cpc": 1.818235,
-      "leads": 3,
-      "cost_per_lead": 10.303333333333333
+      "spend": 43.36,
+      "impressions": 1068,
+      "clicks": 27,
+      "ctr": 2.52809,
+      "cpc": 1.605926,
+      "leads": 5,
+      "cost_per_lead": 8.672
     },
     {
       "date": "2026-11-28",
@@ -1703,13 +1703,13 @@
       "campaign_id": "120246911899740186",
       "campaign": "[Cadastro][Sitges][Investidores] - Formulário",
       "adset": "",
-      "spend": 12.88,
-      "impressions": 2246,
-      "clicks": 128,
-      "ctr": 5.69902,
-      "cpc": 0.100625,
-      "leads": 4,
-      "cost_per_lead": 3.22
+      "spend": 20.04,
+      "impressions": 3586,
+      "clicks": 222,
+      "ctr": 6.190742,
+      "cpc": 0.09027,
+      "leads": 5,
+      "cost_per_lead": 4.008
     },
     {
       "date": "2026-11-28",
@@ -1718,9 +1718,9 @@
       "campaign": "[Cadastro][Horizon Trade Center] - Formulário",
       "adset": "",
       "spend": 10.01,
-      "impressions": 124,
+      "impressions": 125,
       "clicks": 1,
-      "ctr": 0.806452,
+      "ctr": 0.8,
       "cpc": 10.01,
       "leads": 0,
       "cost_per_lead": null
@@ -1731,11 +1731,11 @@
       "campaign_id": "120249317522920186",
       "campaign": "[Cadastro][Sun Beach Home] - Formulário",
       "adset": "",
-      "spend": 11.46,
-      "impressions": 121,
+      "spend": 11.5,
+      "impressions": 124,
       "clicks": 7,
-      "ctr": 5.785124,
-      "cpc": 1.637143,
+      "ctr": 5.645161,
+      "cpc": 1.642857,
       "leads": 0,
       "cost_per_lead": null
     }
@@ -1745,8 +1745,8 @@
       {
         "account": "CA - LANÇAMENTOS",
         "currency": "BRL",
-        "balance_available": 4435.86,
-        "funding_label": "Saldo disponível (R$4.435,86 BRL)"
+        "balance_available": 4413.02,
+        "funding_label": "Saldo disponível (R$4.413,02 BRL)"
       },
       {
         "account": "CA - INSTITUCIONAL",
@@ -1764,7 +1764,7 @@
         "daily_budget": 70,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 58.54
+        "budget_remaining": 58.5
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -1824,7 +1824,7 @@
         "daily_budget": 20,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 7.12
+        "budget_remaining": 0
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2004,7 +2004,7 @@
         "daily_budget": 45,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 14.09
+        "budget_remaining": 1.64
       },
       {
         "account": "CA - LANÇAMENTOS",
