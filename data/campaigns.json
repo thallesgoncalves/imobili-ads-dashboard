@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:57:01.301Z",
+  "generated_at": "2026-11-29T16:42:37.006Z",
   "source": "meta-marketing-api",
   "days_back": 90,
   "rows": [
@@ -1675,13 +1675,13 @@
       "campaign_id": "120249317522920186",
       "campaign": "[Cadastro][Sun Beach Home] - Formulário",
       "adset": "",
-      "spend": 35.71,
-      "impressions": 669,
+      "spend": 35.75,
+      "impressions": 670,
       "clicks": 23,
-      "ctr": 3.437967,
-      "cpc": 1.552609,
+      "ctr": 3.432836,
+      "cpc": 1.554348,
       "leads": 2,
-      "cost_per_lead": 17.855
+      "cost_per_lead": 17.875
     },
     {
       "date": "2026-11-28",
@@ -1745,13 +1745,13 @@
       "campaign_id": "120230292508270186",
       "campaign": "[Cadastro][Stella Maris] - Formulário",
       "adset": "",
-      "spend": 5.17,
-      "impressions": 140,
-      "clicks": 6,
-      "ctr": 4.285714,
-      "cpc": 0.861667,
-      "leads": 0,
-      "cost_per_lead": null
+      "spend": 27.69,
+      "impressions": 847,
+      "clicks": 19,
+      "ctr": 2.243211,
+      "cpc": 1.457368,
+      "leads": 1,
+      "cost_per_lead": 27.69
     },
     {
       "date": "2026-11-29",
@@ -1759,13 +1759,13 @@
       "campaign_id": "120246911899740186",
       "campaign": "[Cadastro][Sitges][Investidores] - Formulário",
       "adset": "",
-      "spend": 6.86,
-      "impressions": 1580,
-      "clicks": 112,
-      "ctr": 7.088608,
-      "cpc": 0.06125,
+      "spend": 9.24,
+      "impressions": 1882,
+      "clicks": 135,
+      "ctr": 7.17322,
+      "cpc": 0.068444,
       "leads": 2,
-      "cost_per_lead": 3.43
+      "cost_per_lead": 4.62
     }
   ],
   "budgets": {
@@ -1773,8 +1773,8 @@
       {
         "account": "CA - LANÇAMENTOS",
         "currency": "BRL",
-        "balance_available": 4391.49,
-        "funding_label": "Saldo disponível (R$4.391,49 BRL)"
+        "balance_available": 4363.16,
+        "funding_label": "Saldo disponível (R$4.363,16 BRL)"
       },
       {
         "account": "CA - INSTITUCIONAL",
@@ -1852,7 +1852,7 @@
         "daily_budget": 20,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 13.14
+        "budget_remaining": 10.76
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2032,7 +2032,7 @@
         "daily_budget": 45,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 39.83
+        "budget_remaining": 17.31
       },
       {
         "account": "CA - LANÇAMENTOS",
