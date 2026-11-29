@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:33:33.100Z",
+  "generated_at": "2026-11-29T07:57:01.301Z",
   "source": "meta-marketing-api",
   "days_back": 90,
   "rows": [
@@ -1675,13 +1675,13 @@
       "campaign_id": "120249317522920186",
       "campaign": "[Cadastro][Sun Beach Home] - Formulário",
       "adset": "",
-      "spend": 35.67,
-      "impressions": 668,
+      "spend": 35.71,
+      "impressions": 669,
       "clicks": 23,
-      "ctr": 3.443114,
-      "cpc": 1.55087,
+      "ctr": 3.437967,
+      "cpc": 1.552609,
       "leads": 2,
-      "cost_per_lead": 17.835
+      "cost_per_lead": 17.855
     },
     {
       "date": "2026-11-28",
@@ -1689,13 +1689,13 @@
       "campaign_id": "120230292508270186",
       "campaign": "[Cadastro][Stella Maris] - Formulário",
       "adset": "",
-      "spend": 43.36,
-      "impressions": 1068,
-      "clicks": 27,
-      "ctr": 2.52809,
-      "cpc": 1.605926,
+      "spend": 45.93,
+      "impressions": 1183,
+      "clicks": 31,
+      "ctr": 2.620456,
+      "cpc": 1.481613,
       "leads": 5,
-      "cost_per_lead": 8.672
+      "cost_per_lead": 9.186
     },
     {
       "date": "2026-11-28",
@@ -1703,13 +1703,13 @@
       "campaign_id": "120246911899740186",
       "campaign": "[Cadastro][Sitges][Investidores] - Formulário",
       "adset": "",
-      "spend": 20.04,
-      "impressions": 3586,
-      "clicks": 222,
-      "ctr": 6.190742,
-      "cpc": 0.09027,
+      "spend": 24.33,
+      "impressions": 4437,
+      "clicks": 264,
+      "ctr": 5.949966,
+      "cpc": 0.092159,
       "leads": 5,
-      "cost_per_lead": 4.008
+      "cost_per_lead": 4.866
     },
     {
       "date": "2026-11-28",
@@ -1731,13 +1731,41 @@
       "campaign_id": "120249317522920186",
       "campaign": "[Cadastro][Sun Beach Home] - Formulário",
       "adset": "",
-      "spend": 11.5,
-      "impressions": 124,
+      "spend": 11.54,
+      "impressions": 126,
       "clicks": 7,
-      "ctr": 5.645161,
-      "cpc": 1.642857,
+      "ctr": 5.555556,
+      "cpc": 1.648571,
       "leads": 0,
       "cost_per_lead": null
+    },
+    {
+      "date": "2026-11-29",
+      "account": "CA - LANÇAMENTOS",
+      "campaign_id": "120230292508270186",
+      "campaign": "[Cadastro][Stella Maris] - Formulário",
+      "adset": "",
+      "spend": 5.17,
+      "impressions": 140,
+      "clicks": 6,
+      "ctr": 4.285714,
+      "cpc": 0.861667,
+      "leads": 0,
+      "cost_per_lead": null
+    },
+    {
+      "date": "2026-11-29",
+      "account": "CA - LANÇAMENTOS",
+      "campaign_id": "120246911899740186",
+      "campaign": "[Cadastro][Sitges][Investidores] - Formulário",
+      "adset": "",
+      "spend": 6.86,
+      "impressions": 1580,
+      "clicks": 112,
+      "ctr": 7.088608,
+      "cpc": 0.06125,
+      "leads": 2,
+      "cost_per_lead": 3.43
     }
   ],
   "budgets": {
@@ -1745,8 +1773,8 @@
       {
         "account": "CA - LANÇAMENTOS",
         "currency": "BRL",
-        "balance_available": 4413.02,
-        "funding_label": "Saldo disponível (R$4.413,02 BRL)"
+        "balance_available": 4391.49,
+        "funding_label": "Saldo disponível (R$4.391,49 BRL)"
       },
       {
         "account": "CA - INSTITUCIONAL",
@@ -1764,7 +1792,7 @@
         "daily_budget": 70,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 58.5
+        "budget_remaining": 70
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -1774,7 +1802,7 @@
         "daily_budget": 40,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 29.99
+        "budget_remaining": 40
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -1824,7 +1852,7 @@
         "daily_budget": 20,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 0
+        "budget_remaining": 13.14
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2004,7 +2032,7 @@
         "daily_budget": 45,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 1.64
+        "budget_remaining": 39.83
       },
       {
         "account": "CA - LANÇAMENTOS",
