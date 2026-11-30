@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:54:04.081Z",
+  "generated_at": "2026-11-30T03:52:14.516Z",
   "source": "meta-marketing-api",
   "days_back": 90,
   "rows": [
@@ -1745,13 +1745,13 @@
       "campaign_id": "120230292508270186",
       "campaign": "[Cadastro][Stella Maris] - Formulário",
       "adset": "",
-      "spend": 48.38,
-      "impressions": 1431,
-      "clicks": 26,
-      "ctr": 1.816911,
-      "cpc": 1.860769,
-      "leads": 2,
-      "cost_per_lead": 24.19
+      "spend": 60.66,
+      "impressions": 1809,
+      "clicks": 37,
+      "ctr": 2.045329,
+      "cpc": 1.639459,
+      "leads": 3,
+      "cost_per_lead": 20.22
     },
     {
       "date": "2026-11-29",
@@ -1759,13 +1759,41 @@
       "campaign_id": "120246911899740186",
       "campaign": "[Cadastro][Sitges][Investidores] - Formulário",
       "adset": "",
-      "spend": 18.13,
-      "impressions": 3674,
-      "clicks": 252,
-      "ctr": 6.859009,
-      "cpc": 0.071944,
-      "leads": 4,
-      "cost_per_lead": 4.5325
+      "spend": 24.77,
+      "impressions": 5118,
+      "clicks": 354,
+      "ctr": 6.916764,
+      "cpc": 0.069972,
+      "leads": 7,
+      "cost_per_lead": 3.5385714285714287
+    },
+    {
+      "date": "2026-11-30",
+      "account": "CA - LANÇAMENTOS",
+      "campaign_id": "120230292508270186",
+      "campaign": "[Cadastro][Stella Maris] - Formulário",
+      "adset": "",
+      "spend": 0.63,
+      "impressions": 21,
+      "clicks": 0,
+      "ctr": 0,
+      "cpc": 0,
+      "leads": 0,
+      "cost_per_lead": null
+    },
+    {
+      "date": "2026-11-30",
+      "account": "CA - LANÇAMENTOS",
+      "campaign_id": "120246911899740186",
+      "campaign": "[Cadastro][Sitges][Investidores] - Formulário",
+      "adset": "",
+      "spend": 1.32,
+      "impressions": 346,
+      "clicks": 18,
+      "ctr": 5.202312,
+      "cpc": 0.073333,
+      "leads": 0,
+      "cost_per_lead": null
     }
   ],
   "budgets": {
@@ -1773,8 +1801,8 @@
       {
         "account": "CA - LANÇAMENTOS",
         "currency": "BRL",
-        "balance_available": 4329.97,
-        "funding_label": "Saldo disponível (R$4.329,97 BRL)"
+        "balance_available": 4305.71,
+        "funding_label": "Saldo disponível (R$4.305,71 BRL)"
       },
       {
         "account": "CA - INSTITUCIONAL",
@@ -1852,7 +1880,7 @@
         "daily_budget": 20,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 1.87
+        "budget_remaining": 18.68
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2032,7 +2060,7 @@
         "daily_budget": 45,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 0
+        "budget_remaining": 44.37
       },
       {
         "account": "CA - LANÇAMENTOS",
