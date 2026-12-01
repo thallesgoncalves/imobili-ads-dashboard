@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:11:28.518Z",
+  "generated_at": "2026-12-01T23:49:32.992Z",
   "source": "meta-marketing-api",
   "days_back": 90,
   "rows": [
@@ -1801,13 +1801,13 @@
       "campaign_id": "120230292508270186",
       "campaign": "[Cadastro][Stella Maris] - Formulário",
       "adset": "",
-      "spend": 2.11,
-      "impressions": 96,
-      "clicks": 3,
-      "ctr": 3.125,
-      "cpc": 0.703333,
-      "leads": 0,
-      "cost_per_lead": null
+      "spend": 36.71,
+      "impressions": 1260,
+      "clicks": 17,
+      "ctr": 1.349206,
+      "cpc": 2.159412,
+      "leads": 2,
+      "cost_per_lead": 18.355
     },
     {
       "date": "2026-12-01",
@@ -1815,13 +1815,13 @@
       "campaign_id": "120246911899740186",
       "campaign": "[Cadastro][Sitges][Investidores] - Formulário",
       "adset": "",
-      "spend": 1.55,
-      "impressions": 397,
-      "clicks": 27,
-      "ctr": 6.801008,
-      "cpc": 0.057407,
-      "leads": 0,
-      "cost_per_lead": null
+      "spend": 18.4,
+      "impressions": 4606,
+      "clicks": 275,
+      "ctr": 5.970473,
+      "cpc": 0.066909,
+      "leads": 9,
+      "cost_per_lead": 2.0444444444444443
     }
   ],
   "budgets": {
@@ -1829,8 +1829,8 @@
       {
         "account": "CA - LANÇAMENTOS",
         "currency": "BRL",
-        "balance_available": 4226.24,
-        "funding_label": "Saldo disponível (R$4.226,24 BRL)"
+        "balance_available": 4167.52,
+        "funding_label": "Saldo disponível (R$4.167,52 BRL)"
       },
       {
         "account": "CA - INSTITUCIONAL",
@@ -1908,7 +1908,7 @@
         "daily_budget": 20,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 18.45
+        "budget_remaining": 1.6
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2088,7 +2088,7 @@
         "daily_budget": 45,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 42.89
+        "budget_remaining": 8.29
       },
       {
         "account": "CA - LANÇAMENTOS",
