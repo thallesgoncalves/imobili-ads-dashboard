@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:46:18.043Z",
+  "generated_at": "2026-12-06T00:41:41.202Z",
   "source": "meta-marketing-api",
   "days_back": 90,
   "rows": [
@@ -1941,13 +1941,13 @@
       "campaign_id": "120230292508270186",
       "campaign": "[Cadastro][Stella Maris] - Formulário",
       "adset": "",
-      "spend": 36.49,
-      "impressions": 792,
-      "clicks": 18,
-      "ctr": 2.272727,
-      "cpc": 2.027222,
+      "spend": 54.65,
+      "impressions": 1174,
+      "clicks": 24,
+      "ctr": 2.044293,
+      "cpc": 2.277083,
       "leads": 1,
-      "cost_per_lead": 36.49
+      "cost_per_lead": 54.65
     },
     {
       "date": "2026-12-05",
@@ -1955,13 +1955,13 @@
       "campaign_id": "120246911899740186",
       "campaign": "[Cadastro][Sitges][Investidores] - Formulário",
       "adset": "",
-      "spend": 6.94,
-      "impressions": 1724,
-      "clicks": 122,
-      "ctr": 7.076566,
-      "cpc": 0.056885,
-      "leads": 0,
-      "cost_per_lead": null
+      "spend": 12.8,
+      "impressions": 3152,
+      "clicks": 206,
+      "ctr": 6.535533,
+      "cpc": 0.062136,
+      "leads": 5,
+      "cost_per_lead": 2.56
     },
     {
       "date": "2026-12-05",
@@ -1969,13 +1969,13 @@
       "campaign_id": "120249515201110186",
       "campaign": "[Cadastro][Kenai]",
       "adset": "",
-      "spend": 13.46,
-      "impressions": 944,
-      "clicks": 17,
-      "ctr": 1.800847,
-      "cpc": 0.791765,
-      "leads": 3,
-      "cost_per_lead": 4.486666666666667
+      "spend": 19.39,
+      "impressions": 1418,
+      "clicks": 40,
+      "ctr": 2.820874,
+      "cpc": 0.48475,
+      "leads": 7,
+      "cost_per_lead": 2.77
     }
   ],
   "budgets": {
@@ -1983,8 +1983,8 @@
       {
         "account": "CA - LANÇAMENTOS",
         "currency": "BRL",
-        "balance_available": 3800.28,
-        "funding_label": "Saldo disponível (R$3.800,28 BRL)"
+        "balance_available": 3766.68,
+        "funding_label": "Saldo disponível (R$3.766,68 BRL)"
       },
       {
         "account": "CA - INSTITUCIONAL",
@@ -2002,7 +2002,7 @@
         "daily_budget": 30,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 16.54
+        "budget_remaining": 10.61
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2072,7 +2072,7 @@
         "daily_budget": 20,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 13.06
+        "budget_remaining": 7.2
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2252,7 +2252,7 @@
         "daily_budget": 60,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 23.51
+        "budget_remaining": 5.35
       },
       {
         "account": "CA - LANÇAMENTOS",
