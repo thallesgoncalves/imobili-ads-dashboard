@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:48:11.318Z",
+  "generated_at": "2026-12-20T00:19:08.203Z",
   "source": "meta-marketing-api",
   "days_back": 90,
   "rows": [
@@ -2669,13 +2669,13 @@
       "campaign_id": "120246911899740186",
       "campaign": "[Cadastro][Sitges][Investidores] - Formulário",
       "adset": "",
-      "spend": 9.98,
-      "impressions": 2457,
-      "clicks": 199,
-      "ctr": 8.099308,
-      "cpc": 0.050151,
+      "spend": 12.1,
+      "impressions": 3023,
+      "clicks": 239,
+      "ctr": 7.906054,
+      "cpc": 0.050628,
       "leads": 6,
-      "cost_per_lead": 1.6633333333333333
+      "cost_per_lead": 2.0166666666666666
     },
     {
       "date": "2026-12-19",
@@ -2683,13 +2683,13 @@
       "campaign_id": "120249316656350186",
       "campaign": "[Cadastro][Horizon Trade Center] - Formulário",
       "adset": "",
-      "spend": 15.8,
-      "impressions": 379,
+      "spend": 18.37,
+      "impressions": 445,
       "clicks": 7,
-      "ctr": 1.846966,
-      "cpc": 2.257143,
+      "ctr": 1.573034,
+      "cpc": 2.624286,
       "leads": 1,
-      "cost_per_lead": 15.8
+      "cost_per_lead": 18.37
     },
     {
       "date": "2026-12-19",
@@ -2697,13 +2697,13 @@
       "campaign_id": "120249515201110186",
       "campaign": "[Cadastro][Kenai]",
       "adset": "",
-      "spend": 21.22,
-      "impressions": 1059,
-      "clicks": 20,
-      "ctr": 1.888574,
-      "cpc": 1.061,
-      "leads": 3,
-      "cost_per_lead": 7.073333333333333
+      "spend": 23.64,
+      "impressions": 1182,
+      "clicks": 25,
+      "ctr": 2.115059,
+      "cpc": 0.9456,
+      "leads": 4,
+      "cost_per_lead": 5.91
     },
     {
       "date": "2026-12-19",
@@ -2711,13 +2711,13 @@
       "campaign_id": "120249652661690186",
       "campaign": "[Cadastro][Vista Lagoa]",
       "adset": "",
-      "spend": 26.64,
-      "impressions": 1501,
-      "clicks": 23,
-      "ctr": 1.532312,
-      "cpc": 1.158261,
+      "spend": 29.94,
+      "impressions": 1716,
+      "clicks": 25,
+      "ctr": 1.456876,
+      "cpc": 1.1976,
       "leads": 2,
-      "cost_per_lead": 13.32
+      "cost_per_lead": 14.97
     },
     {
       "date": "2026-12-19",
@@ -2725,13 +2725,13 @@
       "campaign_id": "120249666586210186",
       "campaign": "[Cadastro][SantêTerreno]",
       "adset": "",
-      "spend": 32.47,
-      "impressions": 1578,
-      "clicks": 51,
-      "ctr": 3.231939,
-      "cpc": 0.636667,
+      "spend": 35.58,
+      "impressions": 1735,
+      "clicks": 56,
+      "ctr": 3.227666,
+      "cpc": 0.635357,
       "leads": 2,
-      "cost_per_lead": 16.235
+      "cost_per_lead": 17.79
     }
   ],
   "budgets": {
@@ -2739,8 +2739,8 @@
       {
         "account": "CA - LANÇAMENTOS",
         "currency": "BRL",
-        "balance_available": 1141.98,
-        "funding_label": "Saldo disponível (R$1.141,98 BRL)"
+        "balance_available": 1126.22,
+        "funding_label": "Saldo disponível (R$1.126,22 BRL)"
       },
       {
         "account": "CA - INSTITUCIONAL",
@@ -2758,7 +2758,7 @@
         "daily_budget": 45,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 12.53
+        "budget_remaining": 9.42
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2768,7 +2768,7 @@
         "daily_budget": 40,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 13.36
+        "budget_remaining": 10.06
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2778,7 +2778,7 @@
         "daily_budget": 30,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 8.78
+        "budget_remaining": 6.36
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2798,7 +2798,7 @@
         "daily_budget": 30,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 14.2
+        "budget_remaining": 11.63
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2848,7 +2848,7 @@
         "daily_budget": 20,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 10.02
+        "budget_remaining": 7.9
       },
       {
         "account": "CA - LANÇAMENTOS",
