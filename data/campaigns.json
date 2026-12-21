@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:11:33.095Z",
+  "generated_at": "2026-12-21T17:53:10.015Z",
   "source": "meta-marketing-api",
   "days_back": 90,
   "rows": [
@@ -2795,13 +2795,13 @@
       "campaign_id": "120249666586210186",
       "campaign": "[Cadastro][SantêTerreno]",
       "adset": "",
-      "spend": 54.14,
-      "impressions": 2670,
+      "spend": 54.15,
+      "impressions": 2671,
       "clicks": 59,
-      "ctr": 2.209738,
-      "cpc": 0.917627,
+      "ctr": 2.208911,
+      "cpc": 0.917797,
       "leads": 3,
-      "cost_per_lead": 18.046666666666667
+      "cost_per_lead": 18.05
     },
     {
       "date": "2026-12-21",
@@ -2809,13 +2809,13 @@
       "campaign_id": "120246911899740186",
       "campaign": "[Cadastro][Sitges][Investidores] - Formulário",
       "adset": "",
-      "spend": 2.24,
-      "impressions": 598,
-      "clicks": 41,
-      "ctr": 6.856187,
-      "cpc": 0.054634,
-      "leads": 1,
-      "cost_per_lead": 2.24
+      "spend": 5.35,
+      "impressions": 1358,
+      "clicks": 115,
+      "ctr": 8.468336,
+      "cpc": 0.046522,
+      "leads": 2,
+      "cost_per_lead": 2.675
     },
     {
       "date": "2026-12-21",
@@ -2823,11 +2823,11 @@
       "campaign_id": "120249316656350186",
       "campaign": "[Cadastro][Horizon Trade Center] - Formulário",
       "adset": "",
-      "spend": 1.91,
-      "impressions": 54,
-      "clicks": 5,
-      "ctr": 9.259259,
-      "cpc": 0.382,
+      "spend": 15.5,
+      "impressions": 313,
+      "clicks": 8,
+      "ctr": 2.555911,
+      "cpc": 1.9375,
       "leads": 0,
       "cost_per_lead": null
     },
@@ -2837,13 +2837,13 @@
       "campaign_id": "120249515201110186",
       "campaign": "[Cadastro][Kenai]",
       "adset": "",
-      "spend": 1.29,
-      "impressions": 106,
-      "clicks": 3,
-      "ctr": 2.830189,
-      "cpc": 0.43,
-      "leads": 0,
-      "cost_per_lead": null
+      "spend": 9.45,
+      "impressions": 717,
+      "clicks": 12,
+      "ctr": 1.67364,
+      "cpc": 0.7875,
+      "leads": 1,
+      "cost_per_lead": 9.45
     },
     {
       "date": "2026-12-21",
@@ -2851,11 +2851,11 @@
       "campaign_id": "120249652661690186",
       "campaign": "[Cadastro][Vista Lagoa]",
       "adset": "",
-      "spend": 2.03,
-      "impressions": 128,
-      "clicks": 1,
-      "ctr": 0.78125,
-      "cpc": 2.03,
+      "spend": 27.45,
+      "impressions": 1160,
+      "clicks": 16,
+      "ctr": 1.37931,
+      "cpc": 1.715625,
       "leads": 0,
       "cost_per_lead": null
     },
@@ -2865,13 +2865,13 @@
       "campaign_id": "120249666586210186",
       "campaign": "[Cadastro][SantêTerreno]",
       "adset": "",
-      "spend": 3.26,
-      "impressions": 86,
-      "clicks": 4,
-      "ctr": 4.651163,
-      "cpc": 0.815,
-      "leads": 1,
-      "cost_per_lead": 3.26
+      "spend": 22.98,
+      "impressions": 1017,
+      "clicks": 19,
+      "ctr": 1.86824,
+      "cpc": 1.209474,
+      "leads": 2,
+      "cost_per_lead": 11.49
     }
   ],
   "budgets": {
@@ -2879,8 +2879,8 @@
       {
         "account": "CA - LANÇAMENTOS",
         "currency": "BRL",
-        "balance_available": 855.92,
-        "funding_label": "Saldo disponível (R$855,92 BRL)"
+        "balance_available": 776.44,
+        "funding_label": "Saldo disponível (R$776,44 BRL)"
       },
       {
         "account": "CA - INSTITUCIONAL",
@@ -2898,7 +2898,7 @@
         "daily_budget": 45,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 41.74
+        "budget_remaining": 22.02
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2908,7 +2908,7 @@
         "daily_budget": 40,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 37.97
+        "budget_remaining": 12.55
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2918,7 +2918,7 @@
         "daily_budget": 30,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 28.71
+        "budget_remaining": 20.55
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2934,11 +2934,11 @@
         "account": "CA - LANÇAMENTOS",
         "campaign_id": "120249316656350186",
         "name": "[Cadastro][Horizon Trade Center] - Formulário",
-        "status": "ACTIVE",
+        "status": "PAUSED",
         "daily_budget": 30,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 28.09
+        "budget_remaining": 14.5
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2988,7 +2988,7 @@
         "daily_budget": 20,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 17.76
+        "budget_remaining": 14.65
       },
       {
         "account": "CA - LANÇAMENTOS",
