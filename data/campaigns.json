@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:52:34.794Z",
+  "generated_at": "2026-12-22T19:45:51.193Z",
   "source": "meta-marketing-api",
   "days_back": 90,
   "rows": [
@@ -2879,13 +2879,13 @@
       "campaign_id": "120246911899740186",
       "campaign": "[Cadastro][Sitges][Investidores] - Formulário",
       "adset": "",
-      "spend": 6.39,
-      "impressions": 1736,
-      "clicks": 133,
-      "ctr": 7.66129,
-      "cpc": 0.048045,
+      "spend": 7.67,
+      "impressions": 2050,
+      "clicks": 157,
+      "ctr": 7.658537,
+      "cpc": 0.048854,
       "leads": 2,
-      "cost_per_lead": 3.195
+      "cost_per_lead": 3.835
     },
     {
       "date": "2026-12-22",
@@ -2893,13 +2893,13 @@
       "campaign_id": "120249515201110186",
       "campaign": "[Cadastro][Kenai]",
       "adset": "",
-      "spend": 4.87,
-      "impressions": 339,
-      "clicks": 6,
-      "ctr": 1.769912,
-      "cpc": 0.811667,
-      "leads": 0,
-      "cost_per_lead": null
+      "spend": 11.35,
+      "impressions": 826,
+      "clicks": 16,
+      "ctr": 1.937046,
+      "cpc": 0.709375,
+      "leads": 2,
+      "cost_per_lead": 5.675
     },
     {
       "date": "2026-12-22",
@@ -2907,11 +2907,11 @@
       "campaign_id": "120249652661690186",
       "campaign": "[Cadastro][Vista Lagoa]",
       "adset": "",
-      "spend": 9.58,
-      "impressions": 340,
-      "clicks": 7,
-      "ctr": 2.058824,
-      "cpc": 1.368571,
+      "spend": 23.35,
+      "impressions": 974,
+      "clicks": 13,
+      "ctr": 1.334702,
+      "cpc": 1.796154,
       "leads": 0,
       "cost_per_lead": null
     },
@@ -2921,13 +2921,13 @@
       "campaign_id": "120249666586210186",
       "campaign": "[Cadastro][SantêTerreno]",
       "adset": "",
-      "spend": 6.83,
-      "impressions": 253,
-      "clicks": 5,
-      "ctr": 1.976285,
-      "cpc": 1.366,
-      "leads": 0,
-      "cost_per_lead": null
+      "spend": 24.28,
+      "impressions": 922,
+      "clicks": 36,
+      "ctr": 3.904555,
+      "cpc": 0.674444,
+      "leads": 2,
+      "cost_per_lead": 12.14
     }
   ],
   "budgets": {
@@ -2935,8 +2935,8 @@
       {
         "account": "CA - LANÇAMENTOS",
         "currency": "BRL",
-        "balance_available": 665.46,
-        "funding_label": "Saldo disponível (R$665,46 BRL)"
+        "balance_available": 620.81,
+        "funding_label": "Saldo disponível (R$620,81 BRL)"
       },
       {
         "account": "CA - INSTITUCIONAL",
@@ -2954,7 +2954,7 @@
         "daily_budget": 45,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 38.17
+        "budget_remaining": 20.62
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2964,7 +2964,7 @@
         "daily_budget": 40,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 30.42
+        "budget_remaining": 16.65
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -2974,7 +2974,7 @@
         "daily_budget": 30,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 25.13
+        "budget_remaining": 18.65
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -3040,11 +3040,11 @@
         "account": "CA - LANÇAMENTOS",
         "campaign_id": "120246911899740186",
         "name": "[Cadastro][Sitges][Investidores] - Formulário",
-        "status": "ACTIVE",
+        "status": "PAUSED",
         "daily_budget": 20,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 13.61
+        "budget_remaining": 12.33
       },
       {
         "account": "CA - LANÇAMENTOS",
