@@ -1,8 +1,26 @@
 {
-  "generated_at": "2026-12-22T05:19:55.180Z",
+  "generated_at": "2026-12-22T12:53:17.640Z",
   "source": "contact2sale",
   "days_back": 90,
   "leads": [
+    {
+      "id": "48de20bde328f6568960d840d40f5f89",
+      "created_at": "2026-12-22T02:40:16.000-03:00",
+      "status_alias": "new",
+      "status_name": "Novo",
+      "archived": false,
+      "done": false,
+      "done_price": null,
+      "done_deal_at": null,
+      "company": "IMÓBILI (RODRIGUES E VASCONCELOS)",
+      "seller": "ADELMA IMOBILI ",
+      "source": "Instagram Leads",
+      "channel": "Internet",
+      "product": "FORMS - Sitges [Investidor] V2",
+      "lost_reason": null,
+      "tags": [],
+      "visit": null
+    },
     {
       "id": "16c8ba5193bcdacb10846034d8ed54c9",
       "created_at": "2026-12-22T00:59:30.000-03:00",
@@ -816,8 +834,8 @@
     {
       "id": "95e6f3be9ab6b6e62c7493d4f8993bea",
       "created_at": "2026-12-19T01:03:54.000-03:00",
-      "status_alias": "new",
-      "status_name": "Novo",
+      "status_alias": "under_negotiation",
+      "status_name": "Em negociação",
       "archived": false,
       "done": false,
       "done_price": null,
@@ -852,8 +870,8 @@
     {
       "id": "2857fbc4e262ff03af32a38efddf2d29",
       "created_at": "2026-12-18T23:50:17.000-03:00",
-      "status_alias": "new",
-      "status_name": "Novo",
+      "status_alias": "under_negotiation",
+      "status_name": "Em negociação",
       "archived": false,
       "done": false,
       "done_price": null,
