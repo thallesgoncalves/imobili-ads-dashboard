@@ -1,8 +1,26 @@
 {
-  "generated_at": "2026-12-23T19:26:26.128Z",
+  "generated_at": "2026-12-23T23:49:15.165Z",
   "source": "contact2sale",
   "days_back": 90,
   "leads": [
+    {
+      "id": "5eb6695a7a8fa528a1a48849f1c1778d",
+      "created_at": "2026-12-23T18:53:20.000-03:00",
+      "status_alias": "under_negotiation",
+      "status_name": "Em negociação",
+      "archived": false,
+      "done": false,
+      "done_price": null,
+      "done_deal_at": null,
+      "company": "IMOBILI - Equipe LEGENDS",
+      "seller": "JACKSON GOES MAZONI SILVA",
+      "source": "Instagram Leads",
+      "channel": "Internet",
+      "product": "FORMS - KENAI | V1",
+      "lost_reason": null,
+      "tags": [],
+      "visit": null
+    },
     {
       "id": "f994fdc4d4c9c428d2386048dfc230a2",
       "created_at": "2026-12-23T14:12:55.000-03:00",
@@ -78,8 +96,8 @@
     {
       "id": "accdddd471d74c98442eef5ad4024ce9",
       "created_at": "2026-12-22T22:04:29.000-03:00",
-      "status_alias": "new",
-      "status_name": "Novo",
+      "status_alias": "under_negotiation",
+      "status_name": "Em negociação",
       "archived": false,
       "done": false,
       "done_price": null,
