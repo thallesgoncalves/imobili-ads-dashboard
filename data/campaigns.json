@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:46:53.355Z",
+  "generated_at": "2026-12-26T01:56:57.293Z",
   "source": "meta-marketing-api",
   "days_back": 90,
   "rows": [
@@ -2991,13 +2991,13 @@
       "campaign_id": "120249652661690186",
       "campaign": "[Cadastro][Vista Lagoa]",
       "adset": "",
-      "spend": 38.61,
-      "impressions": 1850,
+      "spend": 38.65,
+      "impressions": 1851,
       "clicks": 25,
-      "ctr": 1.351351,
-      "cpc": 1.5444,
+      "ctr": 1.350621,
+      "cpc": 1.546,
       "leads": 1,
-      "cost_per_lead": 38.61
+      "cost_per_lead": 38.65
     },
     {
       "date": "2026-12-24",
@@ -3005,13 +3005,13 @@
       "campaign_id": "120249666586210186",
       "campaign": "[Cadastro][SantêTerreno]",
       "adset": "",
-      "spend": 46.43,
-      "impressions": 1897,
+      "spend": 46.48,
+      "impressions": 1899,
       "clicks": 43,
-      "ctr": 2.266737,
-      "cpc": 1.079767,
+      "ctr": 2.26435,
+      "cpc": 1.08093,
       "leads": 5,
-      "cost_per_lead": 9.286
+      "cost_per_lead": 9.296
     },
     {
       "date": "2026-12-25",
@@ -3019,13 +3019,13 @@
       "campaign_id": "120249515201110186",
       "campaign": "[Cadastro][Kenai]",
       "adset": "",
-      "spend": 23.35,
-      "impressions": 1697,
+      "spend": 23.36,
+      "impressions": 1698,
       "clicks": 41,
-      "ctr": 2.416028,
-      "cpc": 0.569512,
+      "ctr": 2.414605,
+      "cpc": 0.569756,
       "leads": 7,
-      "cost_per_lead": 3.335714285714286
+      "cost_per_lead": 3.337142857142857
     },
     {
       "date": "2026-12-25",
@@ -3033,13 +3033,13 @@
       "campaign_id": "120249652661690186",
       "campaign": "[Cadastro][Vista Lagoa]",
       "adset": "",
-      "spend": 32.65,
-      "impressions": 1248,
-      "clicks": 25,
-      "ctr": 2.003205,
-      "cpc": 1.306,
+      "spend": 42.88,
+      "impressions": 1663,
+      "clicks": 28,
+      "ctr": 1.683704,
+      "cpc": 1.531429,
       "leads": 1,
-      "cost_per_lead": 32.65
+      "cost_per_lead": 42.88
     },
     {
       "date": "2026-12-25",
@@ -3047,13 +3047,13 @@
       "campaign_id": "120249666586210186",
       "campaign": "[Cadastro][SantêTerreno]",
       "adset": "",
-      "spend": 35.98,
-      "impressions": 1581,
-      "clicks": 44,
-      "ctr": 2.783049,
-      "cpc": 0.817727,
-      "leads": 2,
-      "cost_per_lead": 17.99
+      "spend": 44.99,
+      "impressions": 1916,
+      "clicks": 51,
+      "ctr": 2.661795,
+      "cpc": 0.882157,
+      "leads": 3,
+      "cost_per_lead": 14.996666666666668
     }
   ],
   "budgets": {
@@ -3061,8 +3061,8 @@
       {
         "account": "CA - LANÇAMENTOS",
         "currency": "BRL",
-        "balance_available": 1201.4,
-        "funding_label": "Saldo disponível (R$1.201,40 BRL)"
+        "balance_available": 1179.29,
+        "funding_label": "Saldo disponível (R$1.179,29 BRL)"
       },
       {
         "account": "CA - INSTITUCIONAL",
@@ -3080,7 +3080,7 @@
         "daily_budget": 45,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 9.02
+        "budget_remaining": 0.01
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -3090,7 +3090,7 @@
         "daily_budget": 40,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 7.35
+        "budget_remaining": 0
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -3100,7 +3100,7 @@
         "daily_budget": 30,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 6.65
+        "budget_remaining": 6.64
       },
       {
         "account": "CA - LANÇAMENTOS",
