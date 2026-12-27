@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:09:12.659Z",
+  "generated_at": "2026-12-27T08:44:39.878Z",
   "source": "meta-marketing-api",
   "days_back": 90,
   "rows": [
@@ -3061,11 +3061,11 @@
       "campaign_id": "120249652661690186",
       "campaign": "[Cadastro][Vista Lagoa]",
       "adset": "",
-      "spend": 26.93,
-      "impressions": 1451,
-      "clicks": 29,
-      "ctr": 1.998622,
-      "cpc": 0.928621,
+      "spend": 27.65,
+      "impressions": 1510,
+      "clicks": 30,
+      "ctr": 1.986755,
+      "cpc": 0.921667,
       "leads": 0,
       "cost_per_lead": null
     },
@@ -3075,13 +3075,41 @@
       "campaign_id": "120249666586210186",
       "campaign": "[Cadastro][SantêTerreno]",
       "adset": "",
-      "spend": 32.51,
-      "impressions": 1811,
-      "clicks": 47,
-      "ctr": 2.595251,
-      "cpc": 0.691702,
+      "spend": 33.19,
+      "impressions": 1876,
+      "clicks": 49,
+      "ctr": 2.61194,
+      "cpc": 0.677347,
       "leads": 2,
-      "cost_per_lead": 16.255
+      "cost_per_lead": 16.595
+    },
+    {
+      "date": "2026-12-27",
+      "account": "CA - LANÇAMENTOS",
+      "campaign_id": "120249652661690186",
+      "campaign": "[Cadastro][Vista Lagoa]",
+      "adset": "",
+      "spend": 3.65,
+      "impressions": 212,
+      "clicks": 2,
+      "ctr": 0.943396,
+      "cpc": 1.825,
+      "leads": 0,
+      "cost_per_lead": null
+    },
+    {
+      "date": "2026-12-27",
+      "account": "CA - LANÇAMENTOS",
+      "campaign_id": "120249666586210186",
+      "campaign": "[Cadastro][SantêTerreno]",
+      "adset": "",
+      "spend": 5.97,
+      "impressions": 191,
+      "clicks": 12,
+      "ctr": 6.282723,
+      "cpc": 0.4975,
+      "leads": 0,
+      "cost_per_lead": null
     }
   ],
   "budgets": {
@@ -3089,8 +3117,8 @@
       {
         "account": "CA - LANÇAMENTOS",
         "currency": "BRL",
-        "balance_available": 1107.75,
-        "funding_label": "Saldo disponível (R$1.107,75 BRL)"
+        "balance_available": 1095.17,
+        "funding_label": "Saldo disponível (R$1.095,17 BRL)"
       },
       {
         "account": "CA - INSTITUCIONAL",
@@ -3108,7 +3136,7 @@
         "daily_budget": 45,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 12.49
+        "budget_remaining": 39.03
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -3118,7 +3146,7 @@
         "daily_budget": 40,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 13.07
+        "budget_remaining": 36.35
       },
       {
         "account": "CA - LANÇAMENTOS",
