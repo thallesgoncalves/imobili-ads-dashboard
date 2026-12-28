@@ -1,8 +1,26 @@
 {
-  "generated_at": "2026-12-27T23:48:32.648Z",
+  "generated_at": "2026-12-28T04:05:09.033Z",
   "source": "contact2sale",
   "days_back": 90,
   "leads": [
+    {
+      "id": "0975c3d98301e8845fe8bb3f5627d24a",
+      "created_at": "2026-12-27T23:43:14.000-03:00",
+      "status_alias": "new",
+      "status_name": "Novo",
+      "archived": false,
+      "done": false,
+      "done_price": null,
+      "done_deal_at": null,
+      "company": "IMÓBILI (RODRIGUES E VASCONCELOS)",
+      "seller": "Mayara lima",
+      "source": "Instagram Leads",
+      "channel": "Internet",
+      "product": "FORMS SANTÊ",
+      "lost_reason": null,
+      "tags": [],
+      "visit": null
+    },
     {
       "id": "519d39e76f5dae658b3f3923e597d36f",
       "created_at": "2026-12-27T20:31:04.000-03:00",
@@ -12,8 +30,8 @@
       "done": false,
       "done_price": null,
       "done_deal_at": null,
-      "company": "IMÓBILI (RODRIGUES E VASCONCELOS)",
-      "seller": "Mayara lima",
+      "company": "IMOBILI - Equipe LEGENDS",
+      "seller": "GNERRO JUNQUEIRA JUNIOR",
       "source": "Facebook Leads",
       "channel": "Internet",
       "product": "FORMS VISTA LAGOA",
