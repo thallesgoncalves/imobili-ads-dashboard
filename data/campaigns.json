@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:03:59.536Z",
+  "generated_at": "2026-12-29T20:45:28.759Z",
   "source": "meta-marketing-api",
   "days_back": 90,
   "rows": [
@@ -3119,9 +3119,9 @@
       "adset": "",
       "spend": 37.32,
       "impressions": 2110,
-      "clicks": 36,
-      "ctr": 1.706161,
-      "cpc": 1.036667,
+      "clicks": 38,
+      "ctr": 1.800948,
+      "cpc": 0.982105,
       "leads": 2,
       "cost_per_lead": 18.66
     },
@@ -3131,13 +3131,13 @@
       "campaign_id": "120249666586210186",
       "campaign": "[Cadastro][SantêTerreno]",
       "adset": "",
-      "spend": 41.27,
-      "impressions": 2855,
+      "spend": 41.28,
+      "impressions": 2856,
       "clicks": 56,
-      "ctr": 1.961471,
-      "cpc": 0.736964,
+      "ctr": 1.960784,
+      "cpc": 0.737143,
       "leads": 2,
-      "cost_per_lead": 20.635
+      "cost_per_lead": 20.64
     },
     {
       "date": "2026-12-29",
@@ -3145,13 +3145,13 @@
       "campaign_id": "120249652661690186",
       "campaign": "[Cadastro][Vista Lagoa]",
       "adset": "",
-      "spend": 8.68,
-      "impressions": 390,
-      "clicks": 11,
-      "ctr": 2.820513,
-      "cpc": 0.789091,
-      "leads": 1,
-      "cost_per_lead": 8.68
+      "spend": 26.1,
+      "impressions": 1476,
+      "clicks": 33,
+      "ctr": 2.235772,
+      "cpc": 0.790909,
+      "leads": 2,
+      "cost_per_lead": 13.05
     },
     {
       "date": "2026-12-29",
@@ -3159,11 +3159,11 @@
       "campaign_id": "120249666586210186",
       "campaign": "[Cadastro][SantêTerreno]",
       "adset": "",
-      "spend": 6.99,
-      "impressions": 302,
-      "clicks": 4,
-      "ctr": 1.324503,
-      "cpc": 1.7475,
+      "spend": 27.65,
+      "impressions": 1660,
+      "clicks": 28,
+      "ctr": 1.686747,
+      "cpc": 0.9875,
       "leads": 0,
       "cost_per_lead": null
     }
@@ -3173,8 +3173,8 @@
       {
         "account": "CA - LANÇAMENTOS",
         "currency": "BRL",
-        "balance_available": 880.66,
-        "funding_label": "Saldo disponível (R$880,66 BRL)"
+        "balance_available": 837.96,
+        "funding_label": "Saldo disponível (R$837,96 BRL)"
       },
       {
         "account": "CA - INSTITUCIONAL",
@@ -3192,7 +3192,7 @@
         "daily_budget": 45,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 38.01
+        "budget_remaining": 17.35
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -3202,7 +3202,7 @@
         "daily_budget": 40,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 31.32
+        "budget_remaining": 13.9
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -3498,7 +3498,7 @@
         "account": "CA - INSTITUCIONAL",
         "campaign_id": "120246950202650223",
         "name": "[WP] Open Residence - Vinícius Vasconcelos",
-        "status": "ACTIVE",
+        "status": "PAUSED",
         "daily_budget": 15,
         "budget_level": "campaign",
         "lifetime_budget": null,
