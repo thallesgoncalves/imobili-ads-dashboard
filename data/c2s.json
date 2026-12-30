@@ -1,8 +1,26 @@
 {
-  "generated_at": "2026-12-29T20:46:13.862Z",
+  "generated_at": "2026-12-30T01:45:13.905Z",
   "source": "contact2sale",
   "days_back": 90,
   "leads": [
+    {
+      "id": "bdd4d7742090eba75c65a5770ee28d78",
+      "created_at": "2026-12-29T22:08:27.000-03:00",
+      "status_alias": "under_negotiation",
+      "status_name": "Em negociação",
+      "archived": false,
+      "done": false,
+      "done_price": null,
+      "done_deal_at": null,
+      "company": "IMOBILI - Equipe LEGENDS",
+      "seller": "Carlos Esteves",
+      "source": "Instagram Leads",
+      "channel": "Internet",
+      "product": "FORMS VISTA LAGOA",
+      "lost_reason": null,
+      "tags": [],
+      "visit": null
+    },
     {
       "id": "dad0413e8795b5d90e85deadce17f314",
       "created_at": "2026-12-29T15:52:40.000-03:00",
