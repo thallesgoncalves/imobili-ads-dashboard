@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:57:07.162Z",
+  "generated_at": "2026-12-31T10:03:19.179Z",
   "source": "contact2sale",
   "days_back": 90,
   "leads": [
@@ -2692,9 +2692,9 @@
     {
       "id": "56d3f6fbc7d88c6c98285fbc60d54996",
       "created_at": "2026-12-15T12:58:57.000-03:00",
-      "status_alias": "under_negotiation",
-      "status_name": "Em negociação",
-      "archived": false,
+      "status_alias": "lost",
+      "status_name": "Arquivado",
+      "archived": true,
       "done": false,
       "done_price": null,
       "done_deal_at": null,
@@ -2703,7 +2703,7 @@
       "source": "Facebook Leads",
       "channel": "Internet",
       "product": "FORMS VISTA LAGOA",
-      "lost_reason": null,
+      "lost_reason": "inactive",
       "tags": [],
       "visit": null
     },
