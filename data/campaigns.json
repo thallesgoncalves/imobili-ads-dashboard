@@ -1,50 +1,8 @@
 {
-  "generated_at": "2026-12-30T22:28:46.910Z",
+  "generated_at": "2026-12-31T02:55:50.300Z",
   "source": "meta-marketing-api",
   "days_back": 90,
   "rows": [
-    {
-      "date": "2026-10-01",
-      "account": "CA - LANÇAMENTOS",
-      "campaign_id": "120239878822700186",
-      "campaign": "[Cadastro][BlendGR] - Formulário 26",
-      "adset": "",
-      "spend": 0.2,
-      "impressions": 8,
-      "clicks": 0,
-      "ctr": 0,
-      "cpc": 0,
-      "leads": 0,
-      "cost_per_lead": null
-    },
-    {
-      "date": "2026-10-01",
-      "account": "CA - LANÇAMENTOS",
-      "campaign_id": "120246911899740186",
-      "campaign": "[Cadastro][Sitges][Investidores] - Formulário",
-      "adset": "",
-      "spend": 0.05,
-      "impressions": 13,
-      "clicks": 0,
-      "ctr": 0,
-      "cpc": 0,
-      "leads": 0,
-      "cost_per_lead": null
-    },
-    {
-      "date": "2026-10-01",
-      "account": "CA - LANÇAMENTOS",
-      "campaign_id": "120247042568110186",
-      "campaign": "[Cadastro][Ipioca Beach] - Formulário",
-      "adset": "",
-      "spend": 0.39,
-      "impressions": 11,
-      "clicks": 0,
-      "ctr": 0,
-      "cpc": 0,
-      "leads": 0,
-      "cost_per_lead": null
-    },
     {
       "date": "2026-10-05",
       "account": "CA - LANÇAMENTOS",
@@ -3173,11 +3131,11 @@
       "campaign_id": "120249652661690186",
       "campaign": "[Cadastro][Vista Lagoa]",
       "adset": "",
-      "spend": 24.52,
-      "impressions": 1550,
-      "clicks": 31,
-      "ctr": 2,
-      "cpc": 0.790968,
+      "spend": 35.58,
+      "impressions": 2039,
+      "clicks": 39,
+      "ctr": 1.912702,
+      "cpc": 0.912308,
       "leads": 0,
       "cost_per_lead": null
     },
@@ -3187,13 +3145,13 @@
       "campaign_id": "120249666586210186",
       "campaign": "[Cadastro][SantêTerreno]",
       "adset": "",
-      "spend": 33.67,
-      "impressions": 1890,
-      "clicks": 40,
-      "ctr": 2.116402,
-      "cpc": 0.84175,
+      "spend": 45.53,
+      "impressions": 2507,
+      "clicks": 48,
+      "ctr": 1.914639,
+      "cpc": 0.948542,
       "leads": 5,
-      "cost_per_lead": 6.734
+      "cost_per_lead": 9.106
     }
   ],
   "budgets": {
@@ -3201,8 +3159,8 @@
       {
         "account": "CA - LANÇAMENTOS",
         "currency": "BRL",
-        "balance_available": 733.76,
-        "funding_label": "Saldo disponível (R$733,76 BRL)"
+        "balance_available": 707.55,
+        "funding_label": "Saldo disponível (R$707,55 BRL)"
       },
       {
         "account": "CA - INSTITUCIONAL",
@@ -3220,7 +3178,7 @@
         "daily_budget": 45,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 11.33
+        "budget_remaining": 0
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -3230,7 +3188,7 @@
         "daily_budget": 40,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 15.48
+        "budget_remaining": 4.42
       },
       {
         "account": "CA - LANÇAMENTOS",
