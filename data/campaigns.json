@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:52:01.723Z",
+  "generated_at": "2026-12-31T22:59:29.285Z",
   "source": "meta-marketing-api",
   "days_back": 90,
   "rows": [
@@ -3159,13 +3159,13 @@
       "campaign_id": "120249652661690186",
       "campaign": "[Cadastro][Vista Lagoa]",
       "adset": "",
-      "spend": 22.45,
-      "impressions": 884,
-      "clicks": 18,
-      "ctr": 2.036199,
-      "cpc": 1.247222,
-      "leads": 3,
-      "cost_per_lead": 7.483333333333333
+      "spend": 33.49,
+      "impressions": 1448,
+      "clicks": 32,
+      "ctr": 2.209945,
+      "cpc": 1.046563,
+      "leads": 4,
+      "cost_per_lead": 8.3725
     },
     {
       "date": "2026-12-31",
@@ -3173,13 +3173,13 @@
       "campaign_id": "120249666586210186",
       "campaign": "[Cadastro][SantêTerreno]",
       "adset": "",
-      "spend": 25.08,
-      "impressions": 1187,
-      "clicks": 19,
-      "ctr": 1.600674,
-      "cpc": 1.32,
-      "leads": 0,
-      "cost_per_lead": null
+      "spend": 37.87,
+      "impressions": 1836,
+      "clicks": 38,
+      "ctr": 2.069717,
+      "cpc": 0.996579,
+      "leads": 1,
+      "cost_per_lead": 37.87
     }
   ],
   "budgets": {
@@ -3187,8 +3187,8 @@
       {
         "account": "CA - LANÇAMENTOS",
         "currency": "BRL",
-        "balance_available": 652.62,
-        "funding_label": "Saldo disponível (R$652,62 BRL)"
+        "balance_available": 625.43,
+        "funding_label": "Saldo disponível (R$625,43 BRL)"
       },
       {
         "account": "CA - INSTITUCIONAL",
@@ -3206,7 +3206,7 @@
         "daily_budget": 45,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 19.92
+        "budget_remaining": 7.13
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -3216,7 +3216,7 @@
         "daily_budget": 40,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 17.55
+        "budget_remaining": 6.51
       },
       {
         "account": "CA - LANÇAMENTOS",
