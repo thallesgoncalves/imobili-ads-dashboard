@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:50:38.890Z",
+  "generated_at": "2027-01-01T19:16:38.449Z",
   "source": "meta-marketing-api",
   "days_back": 90,
   "rows": [
@@ -3160,10 +3160,10 @@
       "campaign": "[Cadastro][Vista Lagoa]",
       "adset": "",
       "spend": 41.53,
-      "impressions": 1784,
-      "clicks": 36,
-      "ctr": 2.017937,
-      "cpc": 1.153611,
+      "impressions": 1785,
+      "clicks": 37,
+      "ctr": 2.072829,
+      "cpc": 1.122432,
       "leads": 4,
       "cost_per_lead": 10.3825
     },
@@ -3187,11 +3187,11 @@
       "campaign_id": "120249652661690186",
       "campaign": "[Cadastro][Vista Lagoa]",
       "adset": "",
-      "spend": 7.61,
-      "impressions": 419,
-      "clicks": 10,
-      "ctr": 2.386635,
-      "cpc": 0.761,
+      "spend": 24.32,
+      "impressions": 1181,
+      "clicks": 27,
+      "ctr": 2.286198,
+      "cpc": 0.900741,
       "leads": 0,
       "cost_per_lead": null
     },
@@ -3201,13 +3201,13 @@
       "campaign_id": "120249666586210186",
       "campaign": "[Cadastro][SantêTerreno]",
       "adset": "",
-      "spend": 6.21,
-      "impressions": 409,
-      "clicks": 9,
-      "ctr": 2.200489,
-      "cpc": 0.69,
-      "leads": 0,
-      "cost_per_lead": null
+      "spend": 32.18,
+      "impressions": 1873,
+      "clicks": 38,
+      "ctr": 2.028831,
+      "cpc": 0.846842,
+      "leads": 2,
+      "cost_per_lead": 16.09
     }
   ],
   "budgets": {
@@ -3215,8 +3215,8 @@
       {
         "account": "CA - LANÇAMENTOS",
         "currency": "BRL",
-        "balance_available": 593.55,
-        "funding_label": "Saldo disponível (R$593,55 BRL)"
+        "balance_available": 545.02,
+        "funding_label": "Saldo disponível (R$545,02 BRL)"
       },
       {
         "account": "CA - INSTITUCIONAL",
@@ -3234,7 +3234,7 @@
         "daily_budget": 45,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 38.79
+        "budget_remaining": 12.82
       },
       {
         "account": "CA - LANÇAMENTOS",
@@ -3244,7 +3244,7 @@
         "daily_budget": 40,
         "budget_level": "campaign",
         "lifetime_budget": null,
-        "budget_remaining": 32.39
+        "budget_remaining": 15.68
       },
       {
         "account": "CA - LANÇAMENTOS",
