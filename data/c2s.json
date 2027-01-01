@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:38:26.629Z",
+  "generated_at": "2027-01-01T11:51:09.908Z",
   "source": "contact2sale",
   "days_back": 90,
   "leads": [
@@ -14630,24 +14630,6 @@
       "channel": "Rede Social",
       "product": "BOX",
       "lost_reason": "return_delay",
-      "tags": [],
-      "visit": null
-    },
-    {
-      "id": "9a8ab924506aa088d6b56cc1425ea157",
-      "created_at": "2026-10-03T09:37:13.000-03:00",
-      "status_alias": "lost",
-      "status_name": "Arquivado",
-      "archived": true,
-      "done": false,
-      "done_price": null,
-      "done_deal_at": null,
-      "company": "IMOBILI - Equipe LEGENDS",
-      "seller": "Marcelo Hugo Fialho da Silva",
-      "source": "Instagram Leads",
-      "channel": "Rede Social",
-      "product": "Sitges",
-      "lost_reason": "inactive",
       "tags": [],
       "visit": null
     }
